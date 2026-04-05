@@ -86,7 +86,7 @@ def build_payload(src):
 
     amount = price_obj.get("amount",0)
 
-    currency = price_obj.get("currency","USD")
+    currency = price_obj.get("currency","GBP")
 
     new_price = apply_discount(amount, price_reduction_percentage)
 
